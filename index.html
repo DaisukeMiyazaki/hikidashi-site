@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>hikidashi — semantic search for Obsidian, on your machine</title>
+  <meta name="description" content="hikidashi (引き出し) is a local-first semantic search plugin for Obsidian. A drawer for every thought — draw it out when you need it." />
+  <meta property="og:title" content="hikidashi — semantic search for Obsidian" />
+  <meta property="og:description" content="A drawer for every thought. Local-first semantic search for large, multilingual vaults." />
+  <meta property="og:url" content="https://hikidashi.mdaisuke.net/" />
+  <meta property="og:type" content="website" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LRV9J804ME"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LRV9J804ME');
+  </script>
+  <style>
+    :root{--paper:#FAF9F5;--ink:#22211D;--mut:#74705F;--hair:#E4E1D6;--green:#2F5D50;--soft:#F4F2EA}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",-apple-system,"Segoe UI",sans-serif;line-height:1.75;text-wrap:pretty}
+    .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",Georgia,serif}
+    main{max-width:760px;margin:0 auto;padding:72px 28px 96px}
+    .kicker{font-size:12px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+    h1{font-size:44px;font-weight:600;margin:10px 0 6px;letter-spacing:.01em}
+    .yomi{font-size:15px;color:var(--mut);margin:0 0 22px}
+    .lede{font-size:19px;margin:0 0 8px}
+    .sub{font-size:14.5px;color:var(--mut);margin:0 0 36px}
+    .cta{display:inline-block;background:var(--green);color:#F4F1E8;font-weight:600;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none}
+    .cta:hover{background:#254c40}
+    .cta-note{font-size:12.5px;color:var(--mut);margin-top:10px}
+    .story{background:var(--soft);border-radius:10px;padding:18px 22px;font-size:14.5px;margin:44px 0}
+    .story b{font-weight:600}
+    .story a{color:var(--green)}
+    .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:36px 0 8px}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
+    .card{background:#fff;border:1px solid var(--hair);border-radius:10px;padding:18px 20px}
+    .card h3{font-size:15.5px;margin:0 0 6px}
+    .card p{font-size:13.5px;color:#4A473E;margin:0}
+    .status{font-size:13px;color:var(--mut);border-top:1px solid var(--hair);margin-top:48px;padding-top:18px}
+    footer{max-width:760px;margin:0 auto;padding:0 28px 64px;font-size:13px;color:var(--mut)}
+    footer a{color:var(--green);text-decoration:none}
+    .jp{color:var(--mut)}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="kicker">for Obsidian · local-first</div>
+    <h1 class="serif">hikidashi</h1>
+    <p class="yomi">ひきだし — <span class="jp">a drawer; to draw out</span></p>
+
+    <p class="lede">A drawer for every thought — and a way to draw it out.</p>
+    <p class="sub">Semantic search for large, multilingual Obsidian vaults. Runs on your machine. Your notes never leave it.</p>
+
+    <a class="cta" href="mailto:daisuke.miyazaki012@gmail.com?subject=hikidashi%20waitlist&body=I'd%20like%20early%20access%20to%20hikidashi.%0A%0AVault%20size%20(roughly)%3A%0ALanguages%20in%20your%20notes%3A">Join the waitlist</a>
+    <div class="cta-note">One email when early access opens. Nothing else.</div>
+
+    <div class="story">
+      <b>Born from tidying.</b> In a tidy home, everything has its place — so nothing is ever really lost.
+      hikidashi applies the same practice to your vault: every note has a drawer, and the right one opens
+      when you reach for it. From the maker of <a href="https://obsidian.md/plugins?id=katazuke">katazuke</a>,
+      a family of PKM tools drawn from years of tidying practice.
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Works out of the box</h3>
+        <p>No API keys, no configuration maze. Local models, sensible defaults, first useful result before your coffee cools.</p>
+      </div>
+      <div class="card">
+        <h3>Shows its reasoning</h3>
+        <p>Not a bare similarity score. hikidashi is designed to tell you why a note is related — and to stay stable while you edit.</p>
+      </div>
+      <div class="card">
+        <h3>Yours. No lock-in</h3>
+        <p>One-time license with optional yearly updates — no subscription. Fully local, and your other tools keep working.</p>
+      </div>
+    </div>
+
+    <div class="status">
+      Status: in daily use by its maker on a large Japanese/English vault. Early access is being prepared —
+      the waitlist is the only queue.
+    </div>
+  </main>
+  <footer>
+    <a href="https://mdaisuke.net/">mdaisuke</a> · <a href="https://obsidian.md/plugins?id=katazuke">katazuke</a> · <a href="https://sanpou.mdaisuke.net/">sanpou</a>
+  </footer>
+</body>
+</html>
